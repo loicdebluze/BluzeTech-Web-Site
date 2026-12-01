@@ -1,0 +1,18 @@
+# BluzeTech
+
+> BluzeTech répare et fabrique des pièces en fibre de carbone et en matériaux composites à Québec (Canada). Spécialités : réparation structurale de cadres de vélo en carbone (fissures, impacts, délamination), réparation de pièces carbone de véhicules de prestige, et fabrication sur mesure ou prototypage de pièces composites. Méthodes de réparation issues de l'aérospatiale, entreprise fondée par des diplômés en génie mécanique.
+
+Zone desservie : Québec et environs, déplacements possibles partout au Québec. Évaluation gratuite sur photos.
+Contact : service@bluzetech.com, (581) 305-8601
+
+## Services
+
+- [Réparation de cadres de vélo en carbone](https://www.bluzetech.com/service-reparation-velo-carbone.html): diagnostic par tap-test, réparation par stratification orientée, cuisson sous vide, peinture et inspection finale.
+- [Véhicules de prestige](https://www.bluzetech.com/prestige-vehicules-react/index.html): réparation de pièces aérodynamiques en carbone, correspondance du tissage et du fini, pièces de remplacement sur mesure.
+- [Fabrication et prototypage](https://www.bluzetech.com/service-prototypage-petite-fabrication.html): design et moules, scan 3D, calcul de stratifié, pre-preg, vacuum bagging, forged carbon, petites séries.
+
+## Entreprise
+
+- [Projets réalisés](https://www.bluzetech.com/projets.html): exemples de réparations avant et après.
+- [À propos](https://www.bluzetech.com/about.html): expertise et approche.
+- [Contact et demande de devis](https://www.bluzetech.com/contact.html)

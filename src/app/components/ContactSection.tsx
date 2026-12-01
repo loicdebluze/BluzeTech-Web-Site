@@ -138,7 +138,7 @@ export function ContactSection() {
                 </li>
                 <li className="flex items-center gap-2">
                   <div className="w-1 h-1 rounded-full bg-[#3b82f6]" />
-                  Faire affaires avec des diplomés en génie mécanique
+                  Faire affaire avec des diplômés en génie mécanique
                 </li>
                 <li className="flex items-center gap-2">
                   <div className="w-1 h-1 rounded-full bg-[#3b82f6]" />
@@ -277,8 +277,11 @@ export function ContactSection() {
               </div>
 
               <div>
-                <Label className="text-[#f8fafc] mb-2 block">Photos / fichiers</Label>
+                <Label htmlFor="files" className="text-[#f8fafc] mb-2 block">Photos / fichiers</Label>
                 <input
+                  id="files"
+                  name="files"
+                  aria-label="Photos / fichiers"
                   ref={fileInputRef}
                   type="file"
                   multiple

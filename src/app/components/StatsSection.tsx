@@ -11,8 +11,9 @@ interface StatItemProps {
 function StatItem({ value, label, delay }: StatItemProps) {
   const ref = useRef<HTMLDivElement>(null);
   const isInView = useInView(ref, { once: true });
-  const [count, setCount] = useState(0);
   const numericValue = parseInt(value.replace(/\D/g, ""));
+  // Valeur réelle dès le rendu initial (lisible par les robots); l'animation repart de 0 quand la section devient visible.
+  const [count, setCount] = useState(numericValue || 0);
 
   useEffect(() => {
     if (isInView && numericValue) {

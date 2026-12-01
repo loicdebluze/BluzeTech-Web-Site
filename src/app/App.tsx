@@ -10,7 +10,9 @@ import { CtaBand } from "./components/CtaBand";
 export default function App() {
   return (
     <div className="bg-[#061225]">
+      <a href="#contenu" className="skip-link">Aller au contenu</a>
       <Navbar />
+      <main id="contenu" tabIndex={-1}>
       <Hero />
 
       {/* <PartnersSection /> */}
@@ -77,6 +79,7 @@ Nos fibres de carbone proviennent des mêmes filières que l’industrie aérosp
       {/* <CtaBand /> */}
 
       <ContactSection />
+      </main>
 
       <footer className="py-10 px-6 bg-[#05101a] border-t border-[#12304b]">
         <div className="max-w-6xl mx-auto">

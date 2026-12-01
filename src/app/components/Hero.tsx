@@ -30,7 +30,7 @@ export function Hero() {
           <img
             src="/images/hero-bg.jpg"
             alt=""
-            fetchPriority="high"
+            {...{ fetchpriority: "high" }}
             loading="eager"
             style={{
               position: "absolute",
@@ -105,7 +105,7 @@ export function Hero() {
               color: "#f8fafc",
             }}
           >
-            Matériaux composites.
+            Réparation et fabrication de pièces en carbone à Québec
           </motion.h1>
 
           <motion.p
