@@ -8,14 +8,14 @@ type Project = {
 
 const projects: Project[] = [
   {
-    images: ["/images/Projet-6.jpg", "/images/Projet-6b.jpg"],
-    title: "Réparation base Argon 18",
-    description: "Réparation en fibre de carbone et peinture assortie à la teinte d'origine.",
+    images: ["/images/Projet-9.jpg", "/images/Projet-9e.jpg"],
+    title: "Réparation de hauban",
+    description: "Réparation du hauban fissuré d'un cadre Orbea en carbone, puis peinture.",
   },
   {
-    images: ["/images/projet-3.jpg"],
-    title: "Réparation cadre de vélo de route",
-    description: "Réparation de fissure et remplacement de matériaux.",
+    images: ["/images/Projet-6.jpg", "/images/Projet-6b.jpg"],
+    title: "Réparation de base",
+    description: "Réparation en fibre de carbone et peinture assortie à la teinte d'origine.",
   },
   {
     images: ["/images/projet-4c.png"],
